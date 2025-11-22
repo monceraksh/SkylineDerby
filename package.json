@@ -1,0 +1,27 @@
+{
+  "name": "skyline-derby",
+  "version": "1.0.0",
+  "description": "Encrypted sports prediction pools with FHE",
+  "scripts": {
+    "compile": "hardhat compile",
+    "deploy": "hardhat run scripts/deploy.cjs --network sepolia",
+    "create-matches": "hardhat run scripts/create-test-matches.cjs --network sepolia",
+    "test": "hardhat test",
+    "clean": "hardhat clean"
+  },
+  "devDependencies": {
+    "@fhevm/hardhat-plugin": "^0.3.0-1",
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@zama-fhe/relayer-sdk": "0.3.0-5",
+    "hardhat": "^2.26.3",
+    "dotenv": "^16.4.5",
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  },
+  "dependencies": {
+    "@fhevm/solidity": "^0.9.1",
+    "dotenv": "^16.4.5",
+    "ethers": "^6.13.4"
+  }
+}
