@@ -350,3 +350,4 @@ contract SkylineDerby is ZamaEthereumConfig {
     receive() external payable {}
 }
 
+// Helper functions
